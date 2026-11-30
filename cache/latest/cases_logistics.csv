@@ -6,7 +6,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 453210,,Michael Slavin,H91*,2026-06-23 16:07:00,2026-07-01,2026-06-30 15:00:00,In Production,GUIDES,0.0,WEST,,Surgical,31,7,159,152,True,True,False,True
 454721,,Michael Slavin,H163*,2026-07-14 15:40:00,2026-07-28,2026-07-27 15:00:00,In Production,GUIDES,0.0,WEST,,Surgical,31,7,138,125,True,True,False,True
 454723,,Michael Slavin,H247*,2026-07-14 15:42:00,2026-07-28,2026-07-27 15:00:00,In Production,GUIDES,0.0,WEST,,Surgical,31,7,138,125,True,True,False,True
-462767,,Upasna Janu,V57,2026-10-19 13:35:00,2026-10-27,2026-10-26 15:00:00,In Production,GUIDES,0.0,SOUTHEAST,,Surgical,38,7,41,34,True,True,False,True
+462767,,Upasna Janu,V57,2026-10-19 13:35:00,2026-10-27,2026-10-26 15:00:00,In Production,GUIDES,0.0,SOUTHEAST,,Surgical,31,7,41,34,True,True,False,True
 462165,,Michael Slavin,E328,2026-10-09 13:07:00,2026-11-06,2026-11-05 15:00:00,In Production,GUIDES,0.0,CENTRAL,,Surgical,48,7,51,24,True,True,False,True
 461633,,Scott Walkinshaw,E147*,2026-10-02 12:10:00,2026-11-10,2026-11-09 15:00:00,In Production,KEVIN,0.0,GL,,Fixed,0,3,58,20,True,False,False,True
 464506,,Rani Seeth,V910*,2026-11-10 13:13:00,2026-11-18,2026-11-17 15:00:00,In Production,CTS,0.0,WEST,,Surgical,0,7,19,12,True,False,False,True
@@ -214,7 +214,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 465773,,Anita Verma,F234,2026-11-25 15:17:00,2026-12-04,2026-12-03 15:00:00,In Production,CTS,0.0,WEST,,Surgical,0,7,4,0,False,False,False,False
 465774,,Tom Siewert,EV-112526123134,2026-11-25 15:15:00,2026-12-04,2026-12-03 15:00:00,In Production,EVD SUBMITTED,0.0,NORTH,,Scheduling,0,2,4,0,False,False,False,False
 465787,,Michael Slavin,F60*,2026-11-25 16:38:00,2026-12-04,2026-12-03 15:00:00,In Production,GUIDES,0.0,CENTRAL,,Surgical,0,7,4,0,False,False,False,False
-462384,,John Athos,D54$,2026-10-14 09:29:00,2026-12-07,2026-12-04 15:00:00,In Production,MILLING AO4,0.0,SOUTHEAST,,CAD_CAM,13,2,46,0,False,True,False,True
+462384,,John Athos,D54$,2026-10-14 09:29:00,2026-12-07,2026-12-04 15:00:00,In Production,MILLING AO4,0.0,SOUTHEAST,,CAD_CAM,11,2,46,0,False,True,False,True
 464622,,Logan Brown,V78,2026-11-11 13:08:00,2026-12-07,2026-12-04 14:00:00,In Production,CTS,0.0,UPS: 03,,Surgical,0,7,18,0,False,False,False,False
 464709,,Monika Tyszkowski,P819,2026-11-12 08:46:00,2026-12-07,2026-12-04 14:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,5,2,17,0,False,True,False,True
 465030,,Sean Cullinan,V89,2026-11-24 15:20:00,2026-12-07,2026-12-04 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,5,5,5,0,False,False,False,False
@@ -362,6 +362,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 465691,,James Thomas III,H53*,2026-11-24 16:32:00,2026-12-15,2026-12-10 14:00:00,In Production,IOS,0.0,UPS: 03,,Surgical,0,7,5,0,False,False,False,False
 465707,,James Dong,F56,2026-11-25 09:05:00,2026-12-11,2026-12-10 15:00:00,In Production,SCANNING,0.0,GL,,Surgical,0,7,4,0,False,False,False,False
 465758,,Ravi Barot,F220!,2026-11-25 13:01:00,2026-12-11,2026-12-10 15:00:00,In Production,REMPREP,0.0,,,Removable,0,5,4,0,False,False,False,False
+461553,,Kevin Breen,F241,2026-10-12 13:56:00,2026-12-14,2026-12-11 15:00:00,In Production,CTS,0.0,GL,,Surgical,40,7,48,0,False,True,False,True
 465166,,Poornima Jayaprakash,D324*$,2026-11-18 09:38:00,2026-12-15,2026-12-11 14:00:00,In Production,REMFINISHWALL,0.0,UPS: 02,,Removable,5,5,11,0,False,False,False,False
 465383,,Treneice Mangram,V9*!,2026-11-19 17:45:00,2026-12-14,2026-12-11 15:00:00,In Production,MILLING BRIDGE,0.0,INDIANA,,CAD_CAM,0,2,10,0,False,False,False,False
 465617,,Gary Tapak,H50,2026-11-24 13:18:00,2026-12-14,2026-12-11 15:00:00,In Production,SCANNING,0.0,SOUTHEAST,,Surgical,0,7,5,0,False,False,False,False
