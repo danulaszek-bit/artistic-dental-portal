@@ -1,3 +1,3 @@
 # Auto-generated — do not edit manually.
 # Changing this file forces Streamlit Cloud to redeploy.
-DATA_VERSION = "2026-12-02 05:37:37"
+DATA_VERSION = "2026-12-02 05:41:44"
