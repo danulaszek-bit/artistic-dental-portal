@@ -14,7 +14,7 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465349,AHMSAN,,2026-11-19,2026-12-11,In Production,1097.79,14,False
 465381,NIEMAR,,2026-11-19,2026-12-11,In Production,1652.51,14,False
 465473,RIYTARCHI,,2026-11-20,2026-12-08,In Production,444.95,13,False
-465544,LIAPETBO,,2026-11-23,2026-12-17,In Production,360.57,10,False
+465544,LIAPETBO,,2026-11-23,2026-12-17,Outsourced,360.57,10,False
 465554,DOUBRI,,2026-11-23,2026-12-07,In Production,398.95,10,False
 465555,SHASHE,,2026-11-23,2026-12-07,In Production,89.89,10,False
 465561,PATPINNA,,2026-11-23,2026-12-09,In Production,359.43,10,False
@@ -113,7 +113,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465564,NUCMAG,,2026-11-23,2026-12-09,In Production,65.65,10,False
 465609,BAPBEN,,2026-11-24,2026-12-08,In Production,79.79,9,False
 465653,YERPAT,,2026-11-24,2026-12-07,In Production,90.89,9,False
-465693,LOMANTJO,,2026-11-24,2026-12-07,In Production,69.69,9,False
 465760,DOUBRI,,2026-11-25,2026-12-07,In Production,79.79,8,False
 465762,HOLMARLA,,2026-11-25,2026-12-07,In Production,139.38,8,False
 465780,GIUMIC,,2026-11-25,2026-12-07,In Production,69.69,8,False
@@ -181,8 +180,8 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 466120,BOYMIC,,2026-12-01,2026-12-09,In Production,78.78,2,False
 466121,KORMIK,,2026-12-01,2026-12-09,In Production,78.78,2,False
 466123,BAPBEN,,2026-12-01,2026-12-09,In Production,79.79,2,False
-466124,PATPINNA,,2026-12-01,2026-12-09,In Production,0.0,2,False
 466125,GRISET,,2026-12-01,2026-12-10,In Production,132.33,2,False
+466124,PATPINNA,,2026-12-01,2026-12-09,In Production,0.0,2,False
 466126,PATPINNA,,2026-12-01,2026-12-09,In Production,0.0,2,False
 466128,GRISET,,2026-12-01,2026-12-10,In Production,90.89,2,False
 466127,LIAPETBO,,2026-12-01,2026-12-09,In Production,78.78,2,False
@@ -334,8 +333,8 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465984,MORCHR,,2026-12-01,2026-12-09,In Production,118.08,2,False
 465987,HANMIR,,2026-12-01,2026-12-09,In Production,83.83,2,False
 465986,HANMIR,,2026-12-01,2026-12-09,In Production,167.66,2,False
-465988,HANMIR,,2026-12-01,2026-12-09,In Production,83.83,2,False
 465989,HANMIR,,2026-12-01,2026-12-09,In Production,83.83,2,False
+465988,HANMIR,,2026-12-01,2026-12-09,In Production,83.83,2,False
 465990,CANMICME,,2026-12-01,2026-12-10,In Production,219.08,2,False
 465997,SKRLEO,,2026-12-01,2026-12-10,In Production,118.08,2,False
 465998,MALRYA,,2026-12-01,2026-12-09,In Production,78.78,2,False
@@ -351,10 +350,10 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 466219,MCCSCO,,2026-12-02,2026-12-10,In Production,118.08,1,False
 466221,MCCSCO,,2026-12-02,2026-12-10,In Production,118.08,1,False
 466222,MCCSCO,,2026-12-02,2026-12-10,In Production,118.08,1,False
-466223,MCCSCO,,2026-12-02,2026-12-10,In Production,118.08,1,False
 466225,GAFMEG,,2026-12-02,2026-12-11,In Production,229.17,1,False
-466226,TADSIM,,2026-12-02,2026-12-10,In Production,78.78,1,False
+466223,MCCSCO,,2026-12-02,2026-12-10,In Production,118.08,1,False
 466227,GAFMEG,,2026-12-02,2026-12-23,In Production,118.08,1,False
+466226,TADSIM,,2026-12-02,2026-12-10,In Production,78.78,1,False
 466229,REMTHO,,2026-12-02,2026-12-17,In Production,1060.45,1,False
 466232,REMTHO,,2026-12-02,2026-12-10,In Production,118.08,1,False
 466236,MALRYA,,2026-12-02,2026-12-10,In Production,78.78,1,False
@@ -382,7 +381,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465771,KASNIK,,2026-11-25,2026-12-10,In Production,461.11,8,False
 465799,KOSERI,,2026-11-30,2026-12-18,In Production,283.36,3,False
 465888,GIUMIC,,2026-11-30,2026-12-08,In Production,102.57,3,False
-465898,ALSDIN,,2026-11-30,2026-12-08,In Production,106.24,3,False
 465899,DARDAVSB2,,2026-11-30,2026-12-08,In Production,180.6,3,False
 465900,HOLMARLA,,2026-11-30,2026-12-15,In Production,231.82,3,False
 465902,GIUMIC,,2026-11-30,2026-12-08,In Production,102.57,3,False
@@ -417,7 +415,7 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465703,BOYMIC,Michael Boyle,2026-11-25,2026-12-04,In Production,523.18,8,False
 465788,STRPET,,2026-12-02,2026-12-07,In Production,6.99,1,False
 465336,BREKEVEL,,2026-11-19,2026-12-07,In Production,353.49,14,False
-465480,BRERIC,,2026-11-23,2026-12-07,In Production,0.0,10,False
+465480,BRERIC,,2026-11-23,2026-12-08,In Production,0.0,10,False
 465483,JUEDAV,,2026-11-23,2026-12-07,In Production,285.74,10,False
 465031,MORCHR,,2026-11-24,2026-12-10,In Production,6.99,9,False
 465705,JUEDAV,,2026-11-25,2026-12-10,In Production,285.74,8,False
