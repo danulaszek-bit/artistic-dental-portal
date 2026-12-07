@@ -15,7 +15,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465588,FIEJAM,,2026-11-24,2026-12-18,In Production,0.0,13,False
 465589,FULDAV,,2026-11-24,2026-12-10,In Production,597.83,13,False
 465617,TAPGAR,,2026-11-24,2026-12-14,In Production,969.52,13,False
-465655,DOUBRI,Brian Douts,2026-11-24,2026-12-08,In Production,242.38,13,False
 465694,LEURIN,,2026-11-24,2026-12-11,In Production,1211.94,13,False
 465707,DONJAM,,2026-11-25,2026-12-11,In Production,597.83,12,False
 465740,WALBRIOP,,2026-11-25,2026-12-10,In Production,0.0,12,False
@@ -41,8 +40,8 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 466110,WALBRIOP,,2026-12-01,2026-12-09,In Production,181.78,6,False
 466113,SHESAB,,2026-12-01,2026-12-16,In Production,170.69,6,False
 466114,CUARACMOK,,2026-12-01,2026-12-15,In Production,795.44,6,False
-466132,LAPANT,,2026-12-01,2026-12-14,In Production,742.35,6,False
 466131,KHASUM,,2026-12-01,2026-12-15,In Production,292.88,6,False
+466132,LAPANT,,2026-12-01,2026-12-14,In Production,742.35,6,False
 466142,LOMANTJO,,2026-12-02,2026-12-11,In Production,278.76,5,False
 466148,ATAJAD,,2026-12-02,2026-12-11,In Production,78.78,5,False
 466150,NISLIN,,2026-12-02,2026-12-11,In Production,236.34,5,False
@@ -77,6 +76,7 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465385,ROEAND,,2026-11-20,2026-12-21,In Production,554.49,17,False
 465642,HAJBILWE,,2026-11-24,2026-12-18,In Production,597.45,13,False
 465647,PHIJAC,,2026-11-24,2026-12-09,In Production,417.23,13,False
+465663,NIEMAR,,2026-11-24,2026-12-18,In Production,0.0,13,False
 465681,LAMROB,,2026-11-24,2026-12-11,In Production,414.62,13,False
 465765,EBEMEG,Meg Eber,2026-11-25,2026-12-03,In Production,0.0,12,True
 465778,LIGLAU,,2026-11-25,2026-12-15,In Production,0.0,12,False
@@ -134,8 +134,8 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 466112,PATPINNVO,,2026-12-01,2026-12-09,In Production,69.69,6,False
 466121,KORMIK,,2026-12-01,2026-12-09,In Production,78.78,6,False
 466123,BAPBEN,,2026-12-01,2026-12-09,In Production,79.79,6,False
-466125,GRISET,,2026-12-01,2026-12-10,In Production,132.33,6,False
 466124,PATPINNA,,2026-12-01,2026-12-09,In Production,0.0,6,False
+466125,GRISET,,2026-12-01,2026-12-10,In Production,132.33,6,False
 466126,PATPINNA,,2026-12-01,2026-12-09,In Production,0.0,6,False
 466128,GRISET,,2026-12-01,2026-12-10,In Production,90.89,6,False
 466127,LIAPETBO,,2026-12-01,2026-12-09,In Production,78.78,6,False
@@ -264,12 +264,10 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465363,JANUPACR,Upasna Janu,2026-11-19,2026-12-04,In Production,854.98,18,True
 465377,BAPBENNR,Benjamin Baptist,2026-11-19,2026-11-25,In Production,1696.66,18,True
 465786,ADAAMMDYE,,2026-11-25,2026-12-10,In Production,200.0,12,False
-465787,SLAMICJOL,Michael Slavin,2026-11-25,2026-12-04,In Production,0.0,12,True
 466334,THADEVJOL,,2026-12-03,2027-01-04,In Production,332.9,4,False
 466353,THADEVJOL,,2026-12-03,2026-12-18,In Production,222.92,4,False
 465839,RHICAT,,2026-11-30,2026-12-14,In Production,193.98,7,False
 466161,TADSIMNR,,2026-12-02,2026-12-11,In Production,78.78,5,False
-466214,STRPET,Peter Straka,2026-12-02,2026-12-08,In Production,219.08,5,False
 466454,TADSIM,,2026-12-04,2026-12-11,In Production,0.0,3,False
 466504,LEBRAF,,2026-12-07,2026-12-11,In Production,0.0,0,False
 466505,SAMJACSTC,,2026-12-07,2026-12-10,In Production,0.0,0,False
@@ -359,8 +357,8 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 466352,BERDERCP,,2026-12-03,2026-12-11,In Production,118.08,4,False
 466355,TAPGAR,,2026-12-03,2026-12-11,In Production,128.18,4,False
 466356,CHINIC,,2026-12-03,2026-12-14,In Production,118.08,4,False
-466368,HANMIR,,2026-12-03,2026-12-11,In Production,83.83,4,False
 466369,SHAAMI,,2026-12-03,2026-12-21,In Production,440.28,4,False
+466368,HANMIR,,2026-12-03,2026-12-11,In Production,83.83,4,False
 466370,SEROSA,,2026-12-03,2026-12-11,In Production,167.66,4,False
 466451,ARBFRA,,2026-12-04,2026-12-14,In Production,118.08,3,False
 466452,MALRYA,,2026-12-04,2026-12-14,In Production,78.78,3,False
