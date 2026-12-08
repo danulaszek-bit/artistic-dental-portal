@@ -16,7 +16,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 464725,,Michael Pauley,P601,2026-11-12 10:17:00,2026-12-01,2026-11-30 14:00:00,In Production,CREDITHOLD,0.0,UPS: 03,,Unknown,7,5,25,7,True,True,False,True
 464533,,James Thomas III,EV-111026110038,2026-11-10 14:19:00,2026-12-04,2026-12-01 14:00:00,In Production,CTS,0.0,UPS: 03,,Surgical,25,7,27,4,True,True,False,True
 465765,,Meg Eber,D238$*,2026-11-25 13:42:00,2026-12-03,2026-12-02 15:00:00,In Production,CTS,0.0,SOUTHEAST,,Surgical,6,7,12,5,True,False,False,True
-465363,,Upasna Janu,P833*,2026-11-19 16:10:00,2026-12-04,2026-12-03 15:00:00,In Production,GUIDES,0.0,INDIANA,,Surgical,13,7,18,4,True,True,False,True
+465363,,Upasna Janu,P833*,2026-11-19 16:10:00,2026-12-04,2026-12-03 15:00:00,In Production,GUIDES,0.0,INDIANA,,Surgical,14,7,18,4,True,True,False,True
 465645,,Daniel Berquist,H293,2026-11-24 14:02:00,2026-12-04,2026-12-03 15:00:00,In Production,CREDITHOLD,0.0,INDIANA,,Unknown,0,5,13,4,True,False,False,True
 461690,,Daniel Kmak,N3*,2026-10-05 09:45:00,2026-12-09,2026-12-08 15:00:00,In Production,GRINDING,0.0,INDIANA,,Fixed,0,3,63,0,False,False,False,False
 462018,,Daniel Kmak,N79*,2026-10-08 10:20:00,2026-12-09,2026-12-08 15:00:00,In Production,MILLINGIP,0.0,INDIANA,,Implants,4,5,60,0,False,False,False,False
@@ -32,7 +32,6 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 465640,,Meghan Gaffney,H24,2026-11-24 13:42:00,2026-12-09,2026-12-08 15:00:00,In Production,REMIPSABRINA,0.0,SOUTHEAST,,Removable,0,5,13,0,False,False,False,False
 465647,,Jacob Philip,H32,2026-11-24 14:06:00,2026-12-09,2026-12-08 15:00:00,In Production,REMFINISHWALL,0.0,INDIANA,,Removable,0,5,13,0,False,False,False,False
 465690,,Tariq Riyal,H61,2026-11-24 16:27:00,2026-12-09,2026-12-08 15:00:00,In Production,METALFINISHING,0.0,GL,,Fixed,0,3,13,0,False,False,False,False
-465751,,Beata Lezerkiewicz,F215,2026-11-25 12:52:00,2026-12-09,2026-12-08 15:00:00,In Production,SINTERING,0.0,CENTRAL,,CAD_CAM,0,2,12,0,False,False,False,False
 465759,,Joshua Willard,F928*,2026-11-25 12:57:00,2026-12-11,2026-12-08 14:00:00,In Production,PRINTING,0.0,UPS: 03,,CAD_CAM,6,2,12,0,False,True,False,True
 465790,,James Lovelace,V109,2026-11-30 08:23:00,2026-12-09,2026-12-08 15:00:00,In Production,SINTERING,0.0,GL,,CAD_CAM,0,2,7,0,False,False,False,False
 465794,,Linora Nissan,V221,2026-11-30 08:28:00,2026-12-09,2026-12-08 15:00:00,In Production,HENRY,0.0,GL,,Fixed,0,3,7,0,False,False,False,False
@@ -190,6 +189,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 465691,,James Thomas III,H53*,2026-11-24 16:32:00,2026-12-15,2026-12-10 14:00:00,In Production,MILLINGIP,0.0,UPS: 03,,Implants,6,5,13,0,False,True,False,True
 465694,,Ringo Leung,F153*,2026-11-24 18:34:00,2026-12-11,2026-12-10 15:00:00,In Production,SCANNING,0.0,INDIANA,,Surgical,0,7,13,0,False,False,False,False
 465707,,James Dong,F56,2026-11-25 09:05:00,2026-12-11,2026-12-10 15:00:00,In Production,CTS,0.0,GL,,Surgical,4,7,12,0,False,False,False,False
+465751,,Beata Lezerkiewicz,F215,2026-11-25 12:52:00,2026-12-11,2026-12-10 15:00:00,In Production,SINTERING,0.0,CENTRAL,,CAD_CAM,0,2,12,0,False,False,False,False
 465758,,Ravi Barot,F220!,2026-11-25 13:01:00,2026-12-11,2026-12-10 15:00:00,In Production,REMOUT,0.0,,,Removable,6,5,12,0,False,True,False,True
 465779,,Jad Atassi,F924*,2026-11-25 15:32:00,2026-12-11,2026-12-10 15:00:00,In Production,REMIPLIZ,0.0,GL,,Removable,6,5,12,0,False,True,False,True
 465845,,Manas Chug,V106,2026-11-30 12:39:00,2026-12-11,2026-12-10 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,3,2,7,0,False,True,False,True
