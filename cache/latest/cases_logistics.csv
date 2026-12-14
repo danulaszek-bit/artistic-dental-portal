@@ -115,6 +115,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 466388,,Christine Petrilla,P917*,2026-12-03 15:13:00,2026-12-16,2026-12-15 15:00:00,In Production,PRINTING,0.0,CENTRAL,,CAD_CAM,0,2,10,0,False,False,False,False
 466416,,Patrick Hann,E358,2026-12-04 08:53:00,2026-12-16,2026-12-15 15:00:00,In Production,MILLING AO4,0.0,GL,,CAD_CAM,2,2,9,0,False,False,False,False
 466428,,Ami Shah,E47*,2026-12-04 10:47:00,2026-12-16,2026-12-15 15:00:00,In Production,FIXEDQC,0.0,WEST,,Fixed,0,3,9,0,False,False,False,False
+466464,,Peter Gallos,E209,2026-12-04 13:54:00,2026-12-16,2026-12-15 15:00:00,In Production,REMREPAIR,0.0,WEST,,Removable,6,5,9,0,False,True,False,True
 466476,,Eman Alsahlani,EV-120426131258,2026-12-04 15:38:00,2026-12-16,2026-12-15 15:00:00,In Production,PORCIP NINI,0.0,GL,,Implants,0,5,9,0,False,False,False,False
 466478,,Eman Alsahlani,EV-120426132838,2026-12-04 15:52:00,2026-12-16,2026-12-15 15:00:00,In Production,REMIPVICTORIA,0.0,GL,,Removable,3,5,9,0,False,False,False,False
 466495,,Elizabeth Tucker,V61,2026-12-07 08:41:00,2026-12-16,2026-12-15 15:00:00,In Production,MILLINGIP,0.0,GL,,Implants,0,5,6,0,False,False,False,False
@@ -144,7 +145,6 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 466687,,Michael Boyle,H912*,2026-12-08 11:29:00,2026-12-16,2026-12-15 15:00:00,In Production,PORCIP LISA,0.0,GL,,Implants,0,5,5,0,False,False,False,False
 466688,,Mohammed Ismail,H3*,2026-12-08 11:32:00,2026-12-16,2026-12-15 15:00:00,In Production,GRINDING,0.0,INDIANA,,Fixed,0,3,5,0,False,False,False,False
 466692,,Logan Brown,EV-120826091906,2026-12-08 11:42:00,2026-12-16,2026-12-15 14:00:00,In Production,FIXEDQC,0.0,UPS: 03,,Fixed,0,3,5,0,False,False,False,False
-466694,,Mark Niemiec,EV-120826094757,2026-12-08 11:56:00,2026-12-21,2026-12-15 14:00:00,In Production,MATCHING TABLE,0.0,UPS: 03,,Fixed,3,3,5,0,False,False,False,False
 466695,,Scott McCarty,H303,2026-12-08 12:12:00,2026-12-16,2026-12-15 15:00:00,In Production,MILLINGIP,0.0,CENTRAL,,Implants,0,5,5,0,False,False,False,False
 466696,,Scott McCarty,H265,2026-12-08 12:12:00,2026-12-16,2026-12-15 15:00:00,In Production,MILLINGIP,0.0,CENTRAL,,Implants,0,5,5,0,False,False,False,False
 466697,,Scott McCarty,H200,2026-12-08 12:13:00,2026-12-16,2026-12-15 15:00:00,In Production,MILLINGIP,0.0,CENTRAL,,Implants,0,5,5,0,False,False,False,False
@@ -290,7 +290,6 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 466353,,Devang Thakkar,P121,2026-12-03 13:22:00,2026-12-18,2026-12-17 15:00:00,In Production,REMIPMARY,0.0,CENTRAL,,Removable,0,5,10,0,False,False,False,False
 466427,,Victor Grandinetti,E54*,2026-12-04 10:43:00,2026-12-18,2026-12-17 15:00:00,In Production,SPLFINISH,0.0,GL,,Fixed,0,3,9,0,False,False,False,False
 466435,,Pinal Patel,E351*,2026-12-04 11:00:00,2026-12-18,2026-12-17 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,5,2,9,0,False,True,False,True
-466464,,Peter Gallos,E209,2026-12-04 13:54:00,2026-12-18,2026-12-17 15:00:00,In Production,REMREPAIR,0.0,WEST,,Removable,6,5,9,0,False,True,False,True
 466469,,Daniel Kmak,E314,2026-12-04 14:58:00,2026-12-18,2026-12-17 15:00:00,In Production,REMTRYINWALL,0.0,INDIANA,,Removable,6,5,9,0,False,True,False,True
 466479,,Poornima Gangaji,EV-120426134517,2026-12-04 17:28:00,2026-12-18,2026-12-17 15:00:00,In Production,GUIDES,0.0,WEST,,Surgical,6,7,9,0,False,False,False,False
 466488,,Kevin Breen,P499,2026-12-08 07:56:00,2026-12-18,2026-12-17 15:00:00,In Production,REMPROCESSSHELF,0.0,NORTH,,Removable,4,5,5,0,False,False,False,False
