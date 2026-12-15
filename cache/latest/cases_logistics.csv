@@ -14,7 +14,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 466110,,Brian Walczak,H98*,2026-12-01 15:52:00,2026-12-09,2026-12-08 15:00:00,In Production,CTS,0.0,SOUTHEAST,,Surgical,11,7,13,6,True,True,False,True
 466459,,Hwaiyin Chang,E310,2026-12-04 13:37:00,2026-12-11,2026-12-10 15:00:00,In Production,REMOUT,0.0,CENTRAL,,Removable,8,5,10,4,True,True,False,True
 465480,,Richard Brenner,V71,2026-11-23 08:59:00,2026-12-14,2026-12-11 15:00:00,In Production,REMOUT,0.0,GL,,Removable,14,5,21,1,True,True,False,True
-466213,,John Mastrud,F101,2026-12-02 13:17:00,2026-12-15,2026-12-14 15:00:00,In Production,CTS,0.0,CENTRAL,,Surgical,7,7,12,0,False,False,False,False
+466213,,John Mastrud,F101,2026-12-02 13:17:00,2026-12-15,2026-12-14 15:00:00,In Production,CTS,0.0,CENTRAL,,Surgical,8,7,12,0,False,True,False,True
 466499,,Jacob Samuel,V276,2026-12-07 08:53:00,2026-12-15,2026-12-14 15:00:00,In Production,FIXEDQC,0.0,NORTH,,Fixed,0,3,7,0,False,False,False,False
 466536,,Peter Liang,V946*&,2026-12-07 11:48:00,2026-12-15,2026-12-14 14:00:00,In Production,REMIPDOM,0.0,UPS: 03,,Removable,0,5,7,0,False,False,False,False
 466771,,Kristina Zivrev,846*,2026-12-09 08:37:00,2026-12-15,2026-12-14 15:00:00,In Production,PRINTING,0.0,CENTRAL,,CAD_CAM,5,2,5,0,False,True,False,True
@@ -118,7 +118,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 466598,,Brandon Santelli,H223*,2026-12-07 14:53:00,2026-12-17,2026-12-16 14:00:00,In Production,SENTFORDESIGN,0.0,UPS: 03,,CAD_CAM,0,2,7,0,False,False,False,False
 466606,,Anthony Lombardi,EV-120726124053,2026-12-07 15:42:00,2026-12-17,2026-12-16 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,0,2,7,0,False,False,False,False
 466607,,Salma Hydari,V901*,2026-12-07 15:42:00,2026-12-17,2026-12-16 15:00:00,In Production,MATCHING TABLE,0.0,WEST,,Fixed,0,3,7,0,False,False,False,False
-466621,,Anthony Lombardi,EV-120726133556,2026-12-07 16:20:00,2026-12-17,2026-12-16 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,5,2,7,0,False,True,False,True
+466621,,Anthony Lombardi,EV-120726133556,2026-12-07 16:20:00,2026-12-17,2026-12-16 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,6,2,7,0,False,True,False,True
 466630,,Mikhail Korolyov,V102*,2026-12-07 16:52:00,2026-12-17,2026-12-16 15:00:00,In Production,REMIPMARY,0.0,GL,,Removable,0,5,7,0,False,False,False,False
 466639,,Jad Atassi,H242,2026-12-08 08:43:00,2026-12-17,2026-12-16 15:00:00,In Production,GRINDING,0.0,GL,,Fixed,0,3,6,0,False,False,False,False
 466640,,Jad Atassi,H225,2026-12-08 08:45:00,2026-12-17,2026-12-16 15:00:00,In Production,PORCIP NINI,0.0,GL,,Implants,0,5,6,0,False,False,False,False
@@ -280,7 +280,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 464251,,Sophia Tekle,E326!,2026-11-06 09:13:00,2026-12-21,2026-12-18 15:00:00,In Production,CTS,0.0,SOUTHEAST,,Surgical,0,7,38,0,False,False,False,False
 465144,,James Thomas III,F904,2026-11-18 08:45:00,2026-12-23,2026-12-18 14:00:00,In Production,MILLING EMAX,0.0,UPS: 03,,CAD_CAM,0,2,26,0,False,False,False,False
 465385,,Andrew Roechner,D156$*,2026-11-20 08:08:00,2026-12-21,2026-12-18 15:00:00,In Production,DIGITALREMOVABLE,0.0,CENTRAL,,Removable,13,5,24,0,False,True,False,True
-465778,,Lauryn Ligocki,EV-112526130911,2026-11-25 15:28:00,2026-12-21,2026-12-18 15:00:00,In Production,CEMENT,0.0,GL,,Fixed,3,3,19,0,False,False,False,False
+465778,,Lauryn Ligocki,EV-112526130911,2026-11-25 15:28:00,2026-12-21,2026-12-18 15:00:00,In Production,CEMENT,0.0,GL,,Fixed,4,3,19,0,False,True,False,True
 465812,,Osmar Rodriguez,D236$,2026-11-30 09:15:00,2026-12-21,2026-12-18 15:00:00,In Production,REMPROCESSSHELF,0.0,GL,,Removable,4,5,14,0,False,False,False,False
 465974,,Bradley Rogge,EV-112326131601,2026-12-11 12:08:00,2026-12-23,2026-12-18 14:00:00,In Production,REMIPLIZ,0.0,UPS: 03,,Removable,0,5,3,0,False,False,False,False
 466248,,Colleen Gaffney,F192,2026-12-02 14:27:00,2026-12-21,2026-12-18 15:00:00,In Production,REMIPLIZ,0.0,SOUTHEAST,,Removable,0,5,12,0,False,False,False,False
