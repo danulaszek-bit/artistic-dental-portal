@@ -43,7 +43,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 466650,,Alisa YouYeon Lee,H234,2026-12-08 09:23:00,2026-12-22,2026-12-21 15:00:00,In Production,FRED,0.0,GL,,Fixed,0,3,12,0,False,False,False,False
 466682,,Michelle Cannon,EV-120826085900,2026-12-08 11:12:00,2026-12-22,2026-12-21 15:00:00,In Production,CADOUT,0.0,INDIANA,,CAD_CAM,5,2,12,0,False,True,False,True
 466690,,Anthony Lombardi,EV-120826091441,2026-12-08 11:32:00,2026-12-22,2026-12-21 15:00:00,In Production,PORCIP NINI,0.0,CENTRAL,,Implants,0,5,12,0,False,False,False,False
-466739,,Veronica Resek,EV-120826120249,2026-12-08 14:09:00,2026-12-22,2026-12-21 15:00:00,In Production,MILLING BRIDGE,0.0,WEST,,CAD_CAM,5,2,12,0,False,True,False,True
+466739,,Veronica Resek,EV-120826120249,2026-12-08 14:09:00,2026-12-22,2026-12-21 15:00:00,In Production,MILLING BRIDGE,0.0,WEST,,CAD_CAM,2,2,12,0,False,False,False,False
 466742,,Michael Frantal,EV-120826120322,2026-12-08 14:22:00,2026-12-22,2026-12-21 14:00:00,In Production,REMIPMARY,0.0,UPS: 03,,Removable,0,5,12,0,False,False,False,False
 466746,,James Santarelli,H68*,2026-12-08 15:02:00,2026-12-22,2026-12-21 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,5,2,12,0,False,True,False,True
 466750,,Sumayyah Khan,H284*,2026-12-08 15:59:00,2026-12-22,2026-12-21 15:00:00,In Production,FRED,0.0,CENTRAL,,Fixed,0,3,12,0,False,False,False,False
@@ -102,13 +102,13 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467292,,John Athos,H16*,2026-12-15 14:22:00,2026-12-22,2026-12-21 15:00:00,In Production,REMIPMARY,0.0,SOUTHEAST,,Removable,0,5,5,0,False,False,False,False
 467310,,Nick Feller,H205*,2026-12-15 15:42:00,2026-12-23,2026-12-21 14:00:00,In Production,PORCIP LISA,0.0,UPS: 03,,Implants,0,5,5,0,False,False,False,False
 467395,,Paige Wells,EV-121626100836,2026-12-16 12:42:00,2026-12-22,2026-12-21 15:00:00,In Production,FRED,0.0,WEST,,Fixed,0,3,4,0,False,False,False,False
-467412,,Pradeep Khurana,F63,2026-12-16 14:29:00,2026-12-22,2026-12-21 15:00:00,In Production,REMIPSABRINA,0.0,CENTRAL,,Removable,4,5,4,0,False,False,False,False
+467412,,Pradeep Khurana,F63,2026-12-16 14:29:00,2026-12-22,2026-12-21 15:00:00,In Production,REMIPSABRINA,0.0,CENTRAL,,Removable,2,5,4,0,False,False,False,False
 467416,,Nick Feller,EV-121626130845,2026-12-16 15:17:00,2026-12-22,2026-12-21 14:00:00,In Production,FRED,0.0,UPS: 03,,Fixed,0,3,4,0,False,False,False,False
 467426,,Joseph Nierzwicki,P187,2026-12-17 08:52:00,2026-12-22,2026-12-21 15:00:00,In Production,FRED,0.0,GL,,Fixed,0,3,3,0,False,False,False,False
 467468,,Salma Hydari,P905*,2026-12-17 12:42:00,2026-12-22,2026-12-21 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,2,2,3,0,False,False,False,False
 465363,,Upasna Janu,P833*,2026-11-19 16:10:00,2026-12-23,2026-12-22 15:00:00,In Production,RUSHMILLINGSHELF,0.0,INDIANA,,CAD_CAM,3,2,31,0,False,True,False,True
 465451,,Alisa YouYeon Lee,F115,2026-12-08 14:58:00,2026-12-23,2026-12-22 15:00:00,In Production,REMOUT,0.0,GL,,Removable,4,5,12,0,False,False,False,False
-465545,,Anna Zborek,V50,2026-12-07 15:07:00,2026-12-28,2026-12-22 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,11,5,13,0,False,True,False,True
+465545,,Anna Zborek,V50,2026-12-07 15:07:00,2026-12-28,2026-12-22 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,3,5,13,0,False,False,False,False
 465813,,Anna Zborek,V264,2026-12-15 09:18:00,2026-12-28,2026-12-22 15:00:00,In Production,REMIPDOM,0.0,GL,,Removable,0,5,5,0,False,False,False,False
 466172,,Christopher Pottorff,D184$,2026-12-02 10:07:00,2026-12-23,2026-12-22 15:00:00,In Production,REMIPMARY,0.0,NORTH,,Removable,3,5,18,0,False,False,False,False
 466227,,Meghan Gaffney,F245,2026-12-02 13:59:00,2026-12-23,2026-12-22 15:00:00,In Production,HENRY,0.0,SOUTHEAST,,Fixed,0,3,18,0,False,False,False,False
@@ -121,7 +121,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467014,,Eman Alsahlani,EV-121026152259,2026-12-11 07:30:00,2026-12-23,2026-12-22 15:00:00,In Production,REMPROCESSSHELF,0.0,GL,,Removable,0,5,9,0,False,False,False,False
 467017,,Jad Atassi,E231,2026-12-11 08:59:00,2026-12-23,2026-12-22 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,5,2,9,0,False,True,False,True
 467018,,Jad Atassi,E324,2026-12-11 09:01:00,2026-12-23,2026-12-22 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,5,2,9,0,False,True,False,True
-467035,,Victor Grandinetti,E138,2026-12-11 09:45:00,2026-12-23,2026-12-22 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,5,5,9,0,False,False,False,False
+467035,,Victor Grandinetti,E138,2026-12-11 09:45:00,2026-12-23,2026-12-22 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,3,5,9,0,False,False,False,False
 467041,,Daniel Berquist,E168,2026-12-11 10:48:00,2026-12-23,2026-12-22 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,5,2,9,0,False,True,False,True
 467048,,Daniel Berquist,E89,2026-12-11 10:52:00,2026-12-23,2026-12-22 14:00:00,In Production,REMOUT,0.0,UPS: 03,,Removable,4,5,9,0,False,False,False,False
 467053,,Beata Lezerkiewicz,E520,2026-12-11 11:49:00,2026-12-23,2026-12-22 15:00:00,In Production,CADOUT,0.0,CENTRAL,,CAD_CAM,5,2,9,0,False,True,False,True
@@ -130,22 +130,23 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467067,,Ryann Maloney,E84,2026-12-11 13:28:00,2026-12-23,2026-12-22 15:00:00,In Production,CADOUT,0.0,SOUTHEAST,,CAD_CAM,5,2,9,0,False,True,False,True
 467070,,Neeva Patel,E219,2026-12-11 13:57:00,2026-12-23,2026-12-22 15:00:00,In Production,CADOUT,0.0,SOUTHEAST,,CAD_CAM,5,2,9,0,False,True,False,True
 467074,,Brian Douts,E158,2026-12-11 14:13:00,2026-12-23,2026-12-22 15:00:00,In Production,MATCHING TABLE,0.0,INDIANA,,Fixed,2,3,9,0,False,False,False,False
-467095,,Asim Ansari,E96*!,2026-12-11 16:45:00,2026-12-23,2026-12-22 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,5,2,9,0,False,True,False,True
-467119,,Raffi Leblebijian,EV-121226091018,2026-12-14 07:55:00,2026-12-23,2026-12-22 15:00:00,In Production,SINTERING,0.0,GL,,CAD_CAM,2,2,6,0,False,False,False,False
+467095,,Asim Ansari,E96*!,2026-12-11 16:45:00,2026-12-23,2026-12-22 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,6,2,9,0,False,True,False,True
+467119,,Raffi Leblebijian,EV-121226091018,2026-12-14 07:55:00,2026-12-23,2026-12-22 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,5,2,6,0,False,True,False,True
 467125,,Michael Giuliano,V221,2026-12-14 08:55:00,2026-12-23,2026-12-22 15:00:00,In Production,FRED,0.0,GL,,Fixed,0,3,6,0,False,False,False,False
 467126,,Jad Atassi,V15,2026-12-14 08:57:00,2026-12-23,2026-12-22 15:00:00,In Production,FRED,0.0,GL,,Fixed,0,3,6,0,False,False,False,False
 467127,,Jacob Samuel,V234,2026-12-14 08:58:00,2026-12-23,2026-12-22 15:00:00,In Production,CADOUT,0.0,NORTH,,CAD_CAM,2,2,6,0,False,False,False,False
-467146,,Nick Feller,EV-121426083301,2026-12-14 10:52:00,2026-12-23,2026-12-22 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,3,2,6,0,False,True,False,True
+467146,,Nick Feller,EV-121426083301,2026-12-14 10:52:00,2026-12-23,2026-12-22 14:00:00,In Production,CADSTALLED,0.0,UPS: 03,,CAD_CAM,5,2,6,0,False,True,False,True
 467168,,Chris Morfas,V123,2026-12-14 13:44:00,2026-12-23,2026-12-22 15:00:00,In Production,REMIPVICTORIA,0.0,INDIANA,,Removable,3,5,6,0,False,False,False,False
 467174,,Tarek Safadi,V70,2026-12-14 13:50:00,2026-12-23,2026-12-22 15:00:00,In Production,REMIPVICTORIA,0.0,INDIANA,,Removable,3,5,6,0,False,False,False,False
 467208,,Austin Czarnecki,EV-121426120157,2026-12-14 14:52:00,2026-12-23,2026-12-22 15:00:00,In Production,MATCHING TABLE,0.0,NORTH,,Fixed,3,3,6,0,False,False,False,False
-467223,,Nick Feller,EV-121426131233,2026-12-14 16:00:00,2026-12-23,2026-12-22 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,3,2,6,0,False,True,False,True
+467219,,Ami Shah,V929*,2026-12-14 15:28:00,2026-12-23,2026-12-22 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,0,2,6,0,False,False,False,False
+467223,,Nick Feller,EV-121426131233,2026-12-14 16:00:00,2026-12-23,2026-12-22 14:00:00,In Production,CADSTALLED,0.0,UPS: 03,,CAD_CAM,5,2,6,0,False,True,False,True
 467235,,Raffi Leblebijian,EV-121426144406,2026-12-15 08:25:00,2026-12-23,2026-12-22 15:00:00,In Production,MATCHING TABLE,0.0,GL,,Fixed,4,3,5,0,False,True,False,True
 467238,,Jad Atassi,H296,2026-12-15 08:36:00,2026-12-23,2026-12-22 15:00:00,In Production,MILLING BRUX,0.0,GL,,CAD_CAM,3,2,5,0,False,True,False,True
 467244,,Logan Brown,EV-121426155139,2026-12-15 08:51:00,2026-12-23,2026-12-22 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,3,2,5,0,False,True,False,True
 467247,,Michael Frantal,EV-121526073054,2026-12-15 10:08:00,2026-12-23,2026-12-22 14:00:00,In Production,MATCHING TABLE,0.0,UPS: 03,,Fixed,4,3,5,0,False,True,False,True
 467248,,Anthony Lombardi,EV-121526080532,2026-12-15 10:15:00,2026-12-23,2026-12-22 15:00:00,In Production,MATCHING TABLE,0.0,CENTRAL,,Fixed,3,3,5,0,False,False,False,False
-467253,,Michael Giuliano,H139*,2026-12-15 12:18:00,2026-12-23,2026-12-22 15:00:00,In Production,MILLINGIP,0.0,GL,,Implants,3,5,5,0,False,False,False,False
+467253,,Michael Giuliano,H139*,2026-12-15 12:18:00,2026-12-23,2026-12-22 15:00:00,In Production,MILLINGIP,0.0,GL,,Implants,2,5,5,0,False,False,False,False
 467255,,Ami Shah,H21*,2026-12-15 12:23:00,2026-12-23,2026-12-22 15:00:00,In Production,MATCHING TABLE,0.0,WEST,,Fixed,4,3,5,0,False,True,False,True
 467258,,Nicholas Salava,H260*,2026-12-15 12:30:00,2026-12-28,2026-12-22 14:00:00,In Production,PRINTING,0.0,UPS: 03,,CAD_CAM,0,2,5,0,False,False,False,False
 467268,,Scott McCarty,H74,2026-12-15 13:56:00,2026-12-23,2026-12-22 15:00:00,In Production,FRED,0.0,CENTRAL,,Fixed,0,3,5,0,False,False,False,False
@@ -170,9 +171,9 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467337,,Israel Warens,EV-121526160911,2026-12-16 08:26:00,2026-12-23,2026-12-22 15:00:00,In Production,MATCHING TABLE,0.0,GL,,Fixed,2,3,4,0,False,False,False,False
 467341,,Eric Kosnic,EV-121526152823,2026-12-16 08:44:00,2026-12-28,2026-12-22 14:00:00,In Production,SPLFINISH,0.0,UPS: 03,,Fixed,0,3,4,0,False,False,False,False
 467404,,Kristina Zivrev,EV-121626113353,2026-12-16 13:51:00,2026-12-23,2026-12-22 15:00:00,In Production,FRED,0.0,CENTRAL,,Fixed,2,3,4,0,False,False,False,False
-467406,,Anthony Lombardi,EV-121626113412,2026-12-16 13:56:00,2026-12-23,2026-12-22 15:00:00,In Production,MILLING BRUX,0.0,CENTRAL,,CAD_CAM,2,2,4,0,False,False,False,False
+467406,,Anthony Lombardi,EV-121626113412,2026-12-16 13:56:00,2026-12-23,2026-12-22 15:00:00,In Production,CADSTALLED,0.0,CENTRAL,,CAD_CAM,0,2,4,0,False,False,False,False
 467428,,Joseph Nierzwicki,P24,2026-12-17 08:59:00,2026-12-23,2026-12-22 15:00:00,In Production,FRED,0.0,GL,,Fixed,0,3,3,0,False,False,False,False
-465452,,Dina Alssaeaidi,H262,2026-12-14 15:10:00,2026-12-28,2026-12-23 15:00:00,In Production,REMTRYINWALL,0.0,CENTRAL,,Removable,5,5,6,0,False,False,False,False
+465452,,Dina Alssaeaidi,H262,2026-12-14 15:10:00,2026-12-28,2026-12-23 15:00:00,In Production,REMTRYINWALL,0.0,CENTRAL,,Removable,3,5,6,0,False,False,False,False
 466643,,Elizabeth Tucker,H117,2026-12-08 08:53:00,2026-12-28,2026-12-23 15:00:00,In Production,FRED,0.0,GL,,Fixed,0,3,12,0,False,False,False,False
 466876,,Patrick Hann,F16*,2026-12-09 16:44:00,2026-12-28,2026-12-23 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,5,2,11,0,False,True,False,True
 466933,,Patrick Yerkes,EV-121026102154,2026-12-10 12:47:00,2026-12-28,2026-12-23 15:00:00,In Production,PORCIP NINI,0.0,WEST,,Implants,0,5,10,0,False,False,False,False
@@ -217,7 +218,6 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467449,,Michael Pauley,P572,2026-12-17 11:06:00,2026-12-28,2026-12-23 14:00:00,In Production,RUSHMILLINGSHELF,0.0,UPS: 03,,CAD_CAM,0,2,3,0,False,False,False,False
 467464,,Anu Sood,P921*,2026-12-17 12:21:00,2026-12-28,2026-12-23 15:00:00,In Production,SCANNING,0.0,NORTH,,Surgical,2,7,3,0,False,False,False,False
 467478,,Gilbert Villasenor,P488,2026-12-17 13:00:00,2026-12-28,2026-12-23 15:00:00,In Production,FRED,0.0,CENTRAL,,Fixed,0,3,3,0,False,False,False,False
-467535,,Michael Boyle,923*,2026-12-17 16:10:00,2026-12-28,2026-12-23 15:00:00,In Production,REMQC,0.0,GL,,Removable,0,5,3,0,False,False,False,False
 467567,,Joseph Nierzwicki,E366,2026-12-18 08:52:00,2026-12-28,2026-12-23 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,0,5,2,0,False,False,False,False
 467569,,Sean Cullinan,E102,2026-12-18 09:00:00,2026-12-28,2026-12-23 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,0,5,2,0,False,False,False,False
 467610,,Josephine Puleo,P843*,2026-12-18 13:41:00,2026-12-28,2026-12-23 15:00:00,In Production,PORCIP LISA,0.0,GL,,Implants,0,5,2,0,False,False,False,False
@@ -259,8 +259,11 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467431,,Jad Atassi,P808,2026-12-17 09:04:00,2026-12-29,2026-12-28 15:00:00,In Production,SENTFORDESIGN,0.0,GL,,CAD_CAM,2,2,3,0,False,False,False,False
 467434,,Ine Suh,P855,2026-12-17 09:09:00,2026-12-29,2026-12-28 15:00:00,In Production,SENTFORDESIGN,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
 467437,,John Athos,P127,2026-12-17 09:32:00,2026-12-29,2026-12-28 15:00:00,In Production,REMTRYINWALL,0.0,SOUTHEAST,,Removable,3,5,3,0,False,False,False,False
+467438,,Anthony Lombardi,EV-121726073510,2026-12-17 09:38:00,2026-12-29,2026-12-28 15:00:00,In Production,IOS,0.0,WEST,,Surgical,0,7,3,0,False,False,False,False
 467441,,Peter Liang,P411*,2026-12-17 09:49:00,2026-12-29,2026-12-28 14:00:00,In Production,PRINTING,0.0,UPS: 03,,CAD_CAM,0,2,3,0,False,False,False,False
+467442,,Jennifer Williams,EV-121726074046,2026-12-17 09:46:00,2026-12-29,2026-12-28 14:00:00,In Production,IOS,0.0,UPS: 03,,Surgical,0,7,3,0,False,False,False,False
 467443,,Demetrios Sarantopoulos,D146$,2026-12-17 09:53:00,2026-12-29,2026-12-28 15:00:00,In Production,REMPROCESSSHELF,0.0,GL,,Removable,0,5,3,0,False,False,False,False
+467447,,Anthony Lombardi,EV-121726083145,2026-12-17 10:56:00,2026-12-29,2026-12-28 15:00:00,In Production,IOS,0.0,WEST,,Surgical,0,7,3,0,False,False,False,False
 467448,,Nick Feller,P556*,2026-12-17 11:04:00,2026-12-29,2026-12-28 14:00:00,In Production,CADSTALLED,0.0,UPS: 03,,CAD_CAM,3,2,3,0,False,True,False,True
 467452,,Harvey Satz,EV-121726083126,2026-12-17 11:12:00,2027-01-05,2026-12-28 14:00:00,In Production,SPLFINISH,0.0,UPS: 03,,Fixed,0,3,3,0,False,False,False,False
 467453,,Lisa Black,D131$!,2026-12-17 11:05:00,2026-12-29,2026-12-28 15:00:00,In Production,CTS,0.0,NORTH,,Surgical,0,7,3,0,False,False,False,False
@@ -272,6 +275,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467485,,Anthony Lombardi,EV-121726094703,2026-12-17 13:18:00,2026-12-29,2026-12-28 15:00:00,In Production,PORCIP LISA,0.0,WEST,,Implants,0,5,3,0,False,False,False,False
 467492,,Jason Douts,P69,2026-12-17 13:37:00,2026-12-29,2026-12-28 15:00:00,In Production,SENTFORDESIGN,0.0,INDIANA,,CAD_CAM,0,2,3,0,False,False,False,False
 467494,,Michael Boyle,P805*,2026-12-17 13:34:00,2026-12-29,2026-12-28 15:00:00,In Production,PORCIP LISA,0.0,GL,,Implants,0,5,3,0,False,False,False,False
+467495,,Mark Niemiec,EV-121726112516,2026-12-17 13:38:00,2027-01-05,2026-12-28 14:00:00,In Production,IOS,0.0,UPS: 03,,Surgical,0,7,3,0,False,False,False,False
 467497,,Michelle Cannon,P812,2026-12-17 13:44:00,2026-12-29,2026-12-28 15:00:00,In Production,FRED,0.0,INDIANA,,Fixed,0,3,3,0,False,False,False,False
 467504,,Anthony LaPorte,P552*,2026-12-17 13:32:00,2026-12-29,2026-12-28 15:00:00,In Production,REM MODELS,0.0,GL,,Removable,3,5,3,0,False,False,False,False
 467512,,Daniel Berquist,P412,2026-12-17 14:04:00,2026-12-29,2026-12-28 15:00:00,In Production,SCANNING,0.0,INDIANA,,Surgical,0,7,3,0,False,False,False,False
@@ -280,13 +284,14 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467540,,Amiel Pappas,867*,2026-12-17 16:29:00,2026-12-29,2026-12-28 15:00:00,In Production,CADOUT,0.0,SOUTHEAST,,CAD_CAM,0,2,3,0,False,False,False,False
 467545,,Christian May,EV-121726114833,2026-12-17 17:12:00,2026-12-29,2026-12-28 15:00:00,In Production,PORCIP LISA,0.0,GL,,Implants,0,5,3,0,False,False,False,False
 467547,,Safia Vohra,EV-121726121641,2026-12-17 17:22:00,2026-12-29,2026-12-28 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,0,2,3,0,False,False,False,False
+467555,,Stephen Seheult,EV-121726140512,2026-12-18 07:56:00,2027-01-04,2026-12-28 14:00:00,In Production,CADSTALLED,0.0,UPS: 03,,CAD_CAM,0,2,2,0,False,False,False,False
 467565,,Anu Sood,E232,2026-12-18 08:42:00,2026-12-29,2026-12-28 15:00:00,In Production,SENTFORDESIGN,0.0,NORTH,,CAD_CAM,0,2,2,0,False,False,False,False
 467568,,David Juel,E180,2026-12-18 08:59:00,2026-12-29,2026-12-28 15:00:00,In Production,REMIPVICTORIA,0.0,GL,,Removable,0,5,2,0,False,False,False,False
 463927,,David Fiore,D224$,2026-11-03 09:48:00,2026-12-30,2026-12-29 15:00:00,In Production,REMTRYINWALL,0.0,GL,,Removable,45,5,47,0,False,True,False,True
 465125,,Monika Tyszkowski,EV-111726113704,2026-11-17 15:50:00,2026-12-30,2026-12-29 15:00:00,In Production,CTS,0.0,GL,,Surgical,27,7,33,0,False,True,False,True
 466379,,Joseph Balice,P911* BLACK TUB &,2026-12-03 14:20:00,2026-12-30,2026-12-29 15:00:00,In Production,GUIDES,0.0,GL,,Surgical,13,7,17,0,False,True,False,True
 466990,,Simon Tadros,P932*,2026-12-10 15:14:00,2026-12-30,2026-12-29 15:00:00,In Production,CADSTALLED,0.0,SOUTHEAST,,CAD_CAM,2,2,10,0,False,False,False,False
-466996,,Andrew Roechner,EV-121026122328,2026-12-10 15:36:00,2026-12-30,2026-12-29 15:00:00,In Production,REM MODELS,0.0,CENTRAL,,Removable,6,5,10,0,False,True,False,True
+466996,,Andrew Roechner,EV-121026122328,2026-12-10 15:36:00,2026-12-30,2026-12-29 15:00:00,In Production,REM MODELS,0.0,CENTRAL,,Removable,7,5,10,0,False,True,False,True
 467022,,Joseph Nierzwicki,E333,2026-12-11 09:08:00,2026-12-30,2026-12-29 15:00:00,In Production,RUSHMILLINGSHELF,0.0,GL,,CAD_CAM,0,2,9,0,False,False,False,False
 467140,,Brian Gambla,D328*,2026-12-14 10:23:00,2026-12-30,2026-12-29 15:00:00,In Production,MILLING IMPLANT,0.0,SOUTHEAST,,Unknown,0,5,6,0,False,False,False,False
 467196,,Mandeep Raina,V293*,2026-12-14 14:35:00,2026-12-30,2026-12-29 15:00:00,In Production,SCANNING,0.0,CENTRAL,,Surgical,0,7,6,0,False,False,False,False
@@ -308,11 +313,16 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467486,,Mikhail Korolyov,P96*,2026-12-17 13:19:00,2026-12-30,2026-12-29 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
 467506,,Ryann Maloney,P131,2026-12-17 13:55:00,2026-12-30,2026-12-29 15:00:00,In Production,SCANNING,0.0,SOUTHEAST,,Surgical,0,7,3,0,False,False,False,False
 467510,,Aditya Pai,P925*,2026-12-17 13:58:00,2026-12-30,2026-12-29 15:00:00,In Production,FRED,0.0,CENTRAL,,Fixed,0,3,3,0,False,False,False,False
+467511,,Neeva Patel,P733,2026-12-17 14:00:00,2026-12-30,2026-12-29 15:00:00,In Production,CADSTALLED,0.0,SOUTHEAST,,CAD_CAM,0,2,3,0,False,False,False,False
 467525,,Nadia Arain,836*,2026-12-17 14:36:00,2026-12-30,2026-12-29 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
 467538,,Nina Arora,829*,2026-12-17 16:20:00,2026-12-30,2026-12-29 15:00:00,In Production,REM MODELS,0.0,SOUTHEAST,,Removable,3,5,3,0,False,False,False,False
 467541,,John Athos,876*,2026-12-17 16:33:00,2026-12-30,2026-12-29 15:00:00,In Production,REM MODELS,0.0,SOUTHEAST,,Removable,3,5,3,0,False,False,False,False
 467542,,Mikhail Korolyov,F903*,2026-12-17 16:36:00,2026-12-30,2026-12-29 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
+467551,,Anthony Lombardi,EV-121726125443,2026-12-18 07:29:00,2026-12-30,2026-12-29 15:00:00,In Production,IOS,0.0,CENTRAL,,Surgical,0,7,2,0,False,False,False,False
+467554,,Monika Tyszkowski,EV-121726131904,2026-12-18 07:44:00,2026-12-30,2026-12-29 15:00:00,In Production,IOS,0.0,GL,,Surgical,0,7,2,0,False,False,False,False
 467557,,Anthony Lombardi,EV-121726140724,2026-12-18 08:07:00,2026-12-30,2026-12-29 15:00:00,In Production,PORCIP LISA,0.0,WEST,,Implants,0,5,2,0,False,False,False,False
+467559,,Logan Brown,EV-121726144422,2026-12-18 08:18:00,2026-12-30,2026-12-29 14:00:00,In Production,IOS,0.0,UPS: 03,,Surgical,0,7,2,0,False,False,False,False
+467566,,Anthony Lombardi,EV-121726135117,2026-12-18 08:53:00,2026-12-30,2026-12-29 15:00:00,In Production,IOS,0.0,CENTRAL,,Surgical,0,7,2,0,False,False,False,False
 467571,,Andrew Jursik,E169,2026-12-18 09:19:00,2026-12-30,2026-12-29 15:00:00,In Production,SCANNING,0.0,GL,,Surgical,0,7,2,0,False,False,False,False
 467573,,Anthony Lombardi,EV-121826065553,2026-12-18 09:29:00,2026-12-30,2026-12-29 15:00:00,In Production,PORCIP LISA,0.0,CENTRAL,,Implants,0,5,2,0,False,False,False,False
 467574,,Dimple Tejani,E329,2026-12-18 09:35:00,2026-12-30,2026-12-29 15:00:00,In Production,REMIPDOM,0.0,GL,,Removable,0,5,2,0,False,False,False,False
@@ -320,6 +330,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467581,,Jason Douts,E73,2026-12-18 11:08:00,2026-12-30,2026-12-29 15:00:00,In Production,SENTFORDESIGN,0.0,INDIANA,,CAD_CAM,0,2,2,0,False,False,False,False
 467588,,Mirette Hanna,E236,2026-12-18 12:36:00,2026-12-30,2026-12-29 15:00:00,In Production,PREP,0.0,CENTRAL,,Hold_Stalled,0,1,2,0,False,False,False,False
 467594,,Linda Gioia Arrich,E204,2026-12-18 12:54:00,2026-12-30,2026-12-29 15:00:00,In Production,HENRY,0.0,WEST,,Fixed,0,3,2,0,False,False,False,False
+467598,,Anthony Lombardi,EV-121826105527,2026-12-18 13:06:00,2026-12-30,2026-12-29 15:00:00,In Production,IOS,0.0,WEST,,Surgical,0,7,2,0,False,False,False,False
 467609,,Thomas Remijas,E97,2026-12-18 13:40:00,2026-12-30,2026-12-29 15:00:00,In Production,PREP,0.0,SOUTHEAST,,Hold_Stalled,0,1,2,0,False,False,False,False
 467615,,Brian Walczak,E150,2026-12-18 13:46:00,2026-12-30,2026-12-29 15:00:00,In Production,REMPREP,0.0,SOUTHEAST,,Removable,0,5,2,0,False,False,False,False
 467621,,Manas Chug,E365,2026-12-18 13:47:00,2026-12-30,2026-12-29 15:00:00,In Production,SCANNING,0.0,WEST,,Surgical,0,7,2,0,False,False,False,False
@@ -338,7 +349,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467212,,Tariq Riyal,F194*,2026-12-14 15:05:00,2027-01-04,2026-12-30 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,2,2,6,0,False,False,False,False
 467231,,Mudra Patel,E301!,2026-12-17 07:47:00,2027-01-04,2026-12-30 15:00:00,In Production,REMTRYINWALL,0.0,WEST,,Removable,3,5,3,0,False,False,False,False
 467277,,Paul Lukawski,H208,2026-12-15 14:07:00,2027-01-04,2026-12-30 15:00:00,In Production,FRED,0.0,WEST,,Fixed,0,3,5,0,False,False,False,False
-467333,,Mark Anderson,H935,2026-12-15 17:10:00,2027-01-04,2026-12-30 15:00:00,In Production,DESIGN,0.0,SOUTHEAST,,Unknown,4,5,5,0,False,False,False,False
+467333,,Mark Anderson,H935,2026-12-15 17:10:00,2027-01-04,2026-12-30 15:00:00,In Production,IOS,0.0,SOUTHEAST,,Surgical,0,7,5,0,False,False,False,False
 467408,,Alexander Grabavoy,F129,2026-12-16 14:07:00,2027-01-04,2026-12-30 15:00:00,In Production,SPLFINISH,0.0,CENTRAL,,Fixed,4,3,4,0,False,True,False,True
 467430,,Joseph Nierzwicki,P328,2026-12-17 09:03:00,2027-01-04,2026-12-30 15:00:00,In Production,SCANNING,0.0,GL,,Surgical,2,7,3,0,False,False,False,False
 467432,,Linora Nissan,P842,2026-12-17 09:06:00,2027-01-04,2026-12-30 15:00:00,In Production,SCANNING,0.0,GL,,Surgical,2,7,3,0,False,False,False,False
@@ -350,6 +361,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467516,,Alexander Grabavoy,P832,2026-12-17 14:12:00,2027-01-04,2026-12-30 15:00:00,In Production,SPLFINISH,0.0,CENTRAL,,Fixed,0,3,3,0,False,False,False,False
 467517,,Derek Berquist,P570,2026-12-17 14:14:00,2027-01-04,2026-12-30 15:00:00,In Production,SPLFINISH,0.0,INDIANA,,Fixed,0,3,3,0,False,False,False,False
 467526,,Joseph Balice,F949*,2026-12-17 14:41:00,2027-01-04,2026-12-30 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,2,2,3,0,False,False,False,False
+467560,,Mark Kuchta,EV-121726153123,2026-12-18 08:23:00,2027-01-04,2026-12-30 15:00:00,In Production,IOS,0.0,GL,,Surgical,0,7,2,0,False,False,False,False
 467563,,Patrick Hann,E149,2026-12-18 08:39:00,2027-01-04,2026-12-30 15:00:00,In Production,SCANNING,0.0,GL,,Surgical,0,7,2,0,False,False,False,False
 467572,,Benjamin Baptist,E304,2026-12-18 09:21:00,2027-01-04,2026-12-30 15:00:00,In Production,HENRY,0.0,GL,,Fixed,2,3,2,0,False,False,False,False
 467579,,Colton Sylvester,E181,2026-12-18 11:00:00,2027-01-04,2026-12-30 14:00:00,In Production,SCANNING,0.0,UPS: 03,,Surgical,0,7,2,0,False,False,False,False
