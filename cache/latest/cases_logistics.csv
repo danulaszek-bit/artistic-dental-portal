@@ -145,7 +145,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467410,,Catherine Rhim,F155,2026-12-16 14:25:00,2026-12-29,2026-12-28 15:00:00,In Production,FRED,0.0,WEST,,Fixed,5,3,5,0,False,True,False,True
 467417,,Michael Frantal,EV-121626130824,2026-12-16 15:32:00,2026-12-29,2026-12-28 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,0,2,5,0,False,False,False,False
 467422,,Eric Kosnic,EV-121626140239,2026-12-16 16:42:00,2026-12-30,2026-12-28 14:00:00,In Production,SPLFINISH,0.0,UPS: 03,,Fixed,1,3,5,0,False,False,False,False
-467423,,Nick Feller,EV-121626150221,2026-12-16 17:29:00,2026-12-29,2026-12-28 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,0,2,5,0,False,False,False,False
+467423,,Nick Feller,EV-121626150221,2026-12-16 17:29:00,2026-12-29,2026-12-28 14:00:00,In Production,CADOUT,0.0,UPS: 03,,CAD_CAM,1,2,5,0,False,False,False,False
 467427,,Logan Brown,EV-121726065059,2026-12-17 08:55:00,2026-12-29,2026-12-28 14:00:00,In Production,PORCIP LISA,0.0,UPS: 03,,Implants,0,5,4,0,False,False,False,False
 467431,,Jad Atassi,P808,2026-12-17 09:04:00,2026-12-29,2026-12-28 15:00:00,In Production,PORCIP LISA,0.0,GL,,Implants,0,5,4,0,False,False,False,False
 467434,,Ine Suh,P855,2026-12-17 09:09:00,2026-12-29,2026-12-28 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,0,2,4,0,False,False,False,False
@@ -162,7 +162,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467454,,Safia Vohra,EV-121726090714,2026-12-17 11:18:00,2026-12-29,2026-12-28 14:00:00,In Production,GRINDING,0.0,UPS: 03,,Fixed,0,3,4,0,False,False,False,False
 467458,,Mark Anderson,EV-121726093412,2026-12-17 11:43:00,2026-12-29,2026-12-28 15:00:00,In Production,GRINDING,0.0,SOUTHEAST,,Fixed,0,3,4,0,False,False,False,False
 467460,,Rajvi Shroff,P939*,2026-12-17 12:05:00,2026-12-29,2026-12-28 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,0,2,4,0,False,False,False,False
-467462,,David Dardick,P851*,2026-12-17 12:15:00,2026-12-29,2026-12-28 15:00:00,In Production,CADOUT,0.0,NORTH,,CAD_CAM,0,2,4,0,False,False,False,False
+467462,,David Dardick,P851*,2026-12-17 12:15:00,2026-12-29,2026-12-28 15:00:00,In Production,CADOUT,0.0,NORTH,,CAD_CAM,1,2,4,0,False,False,False,False
 467463,,Joseph Balice,P930*,2026-12-17 12:19:00,2026-12-29,2026-12-28 15:00:00,In Production,FIXEDQC,0.0,GL,,Fixed,0,3,4,0,False,False,False,False
 467465,,Pinal Patel,P949*,2026-12-17 12:25:00,2026-12-29,2026-12-28 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,0,2,4,0,False,False,False,False
 467466,,Mudra Patel,P92*,2026-12-17 12:28:00,2026-12-29,2026-12-28 15:00:00,In Production,PRINTING,0.0,WEST,,CAD_CAM,0,2,4,0,False,False,False,False
@@ -204,15 +204,15 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467607,,Austin Czarnecki,P938*,2026-12-18 13:31:00,2026-12-29,2026-12-28 15:00:00,In Production,GRINDING,0.0,NORTH,,Fixed,0,3,3,0,False,False,False,False
 467631,,Andrew Jursik,E5*,2026-12-18 14:15:00,2026-12-29,2026-12-28 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
 467632,,Mikhail Korolyov,E53*,2026-12-18 14:19:00,2026-12-29,2026-12-28 15:00:00,In Production,MATCHING TABLE,0.0,GL,,Fixed,0,3,3,0,False,False,False,False
-467640,,Hazel Santiago-Macanip,E47*,2026-12-18 15:13:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,0,2,3,0,False,False,False,False
-467646,,Hazel Santiago-Macanip,E240*,2026-12-18 16:01:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,0,2,3,0,False,False,False,False
-467667,,Vania Olcay,EV-122126070349,2026-12-21 09:18:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,0,0,False,False,False,False
-467669,,Anthony Lombardi,EV-121926070402,2026-12-21 10:13:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,0,2,0,0,False,False,False,False
+467640,,Hazel Santiago-Macanip,E47*,2026-12-18 15:13:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,1,2,3,0,False,False,False,False
+467646,,Hazel Santiago-Macanip,E240*,2026-12-18 16:01:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,1,2,3,0,False,False,False,False
+467667,,Vania Olcay,EV-122126070349,2026-12-21 09:18:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,1,2,0,0,False,False,False,False
+467669,,Anthony Lombardi,EV-121926070402,2026-12-21 10:13:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,1,2,0,0,False,False,False,False
 467672,,Vania Olcay,EV-121926112327,2026-12-21 10:25:00,2026-12-29,2026-12-28 15:00:00,In Production,MATCHING TABLE,0.0,GL,,Fixed,0,3,0,0,False,False,False,False
-467673,,Anthony Lombardi,EV-121926081947,2026-12-21 10:40:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,0,2,0,0,False,False,False,False
-467675,,Anthony Lombardi,EV-122126080959,2026-12-21 10:50:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,0,2,0,0,False,False,False,False
+467673,,Anthony Lombardi,EV-121926081947,2026-12-21 10:40:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,1,2,0,0,False,False,False,False
+467675,,Anthony Lombardi,EV-122126080959,2026-12-21 10:50:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,1,2,0,0,False,False,False,False
 467683,,Michelle Cannon,V86,2026-12-21 12:37:00,2026-12-30,2026-12-28 15:00:00,In Production,SCANNING,0.0,INDIANA,,Surgical,0,7,0,0,False,False,False,False
-467691,,Anthony Lombardi,EV-122126100814,2026-12-21 13:09:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,0,2,0,0,False,False,False,False
+467691,,Anthony Lombardi,EV-122126100814,2026-12-21 13:09:00,2026-12-29,2026-12-28 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,1,2,0,0,False,False,False,False
 467695,,Anthony Lombardi,EV-122126100844,2026-12-21 13:20:00,2026-12-29,2026-12-28 15:00:00,In Production,MILLINGIP,0.0,WEST,,Implants,0,5,0,0,False,False,False,False
 467699,,Anthony Lombardi,EV-122126102547,2026-12-21 13:26:00,2026-12-29,2026-12-28 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,0,2,0,0,False,False,False,False
 467721,,Colleen Gaffney,V64,2026-12-21 14:41:00,2026-12-29,2026-12-28 15:00:00,In Production,REMTRYINWALL,0.0,SOUTHEAST,,Removable,0,5,0,0,False,False,False,False
@@ -273,7 +273,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467576,,Simon Tadros,E206,2026-12-18 10:13:00,2026-12-30,2026-12-29 15:00:00,In Production,FRED,0.0,SOUTHEAST,,Fixed,0,3,3,0,False,False,False,False
 467577,,Michael Giuliano,P946*,2026-12-18 10:25:00,2026-12-30,2026-12-29 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
 467581,,Jason Douts,E73,2026-12-18 11:08:00,2026-12-30,2026-12-29 15:00:00,In Production,CADSTALLED,0.0,INDIANA,,CAD_CAM,0,2,3,0,False,False,False,False
-467582,,Nicas Yiannias,EV-121826085646,2026-12-18 11:06:00,2026-12-30,2026-12-29 14:00:00,In Production,EVD SUBMITTED,0.0,UPS: 03,,Scheduling,0,2,3,0,False,False,False,False
+467582,,Nicas Yiannias,EV-121826085646,2026-12-18 11:06:00,2026-12-30,2026-12-29 14:00:00,In Production,EVD SUBMITTED,0.0,UPS: 03,,Scheduling,1,2,3,0,False,False,False,False
 467585,,Adam Hishmeh,P920*,2026-12-18 12:25:00,2026-12-30,2026-12-29 15:00:00,In Production,GRINDING,0.0,GL,,Fixed,0,3,3,0,False,False,False,False
 467586,,Anthony Lombardi,EV-121826102237,2026-12-18 12:25:00,2026-12-30,2026-12-29 15:00:00,In Production,MATCHING TABLE,0.0,CENTRAL,,Fixed,0,3,3,0,False,False,False,False
 467587,,Vania Olcay,P27*,2026-12-18 12:33:00,2026-12-30,2026-12-29 15:00:00,In Production,GRINDING,0.0,GL,,Fixed,0,3,3,0,False,False,False,False
@@ -284,7 +284,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467596,,Michael Boyle,P918*,2026-12-18 12:57:00,2026-12-30,2026-12-29 15:00:00,In Production,PORCIP LISA,0.0,GL,,Implants,0,5,3,0,False,False,False,False
 467597,,Lena J. Casimir,P16*,2026-12-18 13:07:00,2026-12-30,2026-12-29 15:00:00,In Production,GRINDING,0.0,GL,,Fixed,0,3,3,0,False,False,False,False
 467598,,Anthony Lombardi,EV-121826105527,2026-12-18 13:06:00,2026-12-30,2026-12-29 15:00:00,In Production,MATCHING TABLE,0.0,WEST,,Fixed,0,3,3,0,False,False,False,False
-467601,,Lena J. Casimir,P913*,2026-12-18 13:16:00,2026-12-30,2026-12-29 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
+467601,,Lena J. Casimir,P913*,2026-12-18 13:16:00,2026-12-30,2026-12-29 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,1,2,3,0,False,False,False,False
 467602,,Brian Douts,P933*,2026-12-18 13:19:00,2026-12-30,2026-12-29 15:00:00,In Production,GRINDING,0.0,INDIANA,,Fixed,0,3,3,0,False,False,False,False
 467605,,David Dardick,P44*,2026-12-18 13:22:00,2026-12-30,2026-12-29 15:00:00,In Production,FIXEDQC,0.0,NORTH,,Fixed,0,3,3,0,False,False,False,False
 467608,,Pinal Patel,P935*,2026-12-18 13:36:00,2026-12-30,2026-12-29 15:00:00,In Production,PRINTING,0.0,WEST,,CAD_CAM,0,2,3,0,False,False,False,False
@@ -298,19 +298,19 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467627,,Monika Govoni,P919*,2026-12-18 14:02:00,2026-12-30,2026-12-29 15:00:00,In Production,CADOUT,0.0,GL,,CAD_CAM,0,2,3,0,False,False,False,False
 467628,,John Athos,E86*,2026-12-18 14:07:00,2026-12-30,2026-12-29 15:00:00,In Production,SPLPREP,0.0,SOUTHEAST,,Unknown,0,5,3,0,False,False,False,False
 467633,,Pinal Patel,E41*,2026-12-18 14:21:00,2026-12-30,2026-12-29 15:00:00,In Production,MATCHING TABLE,0.0,WEST,,Fixed,0,3,3,0,False,False,False,False
-467635,,Michael Boyle,E36*,2026-12-18 14:32:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,3,0,False,False,False,False
+467635,,Michael Boyle,E36*,2026-12-18 14:32:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,1,2,3,0,False,False,False,False
 467636,,Pinal Patel,E54*,2026-12-18 14:56:00,2026-12-30,2026-12-29 15:00:00,In Production,MATCHING TABLE,0.0,WEST,,Fixed,0,3,3,0,False,False,False,False
 467637,,Niki Demakakos-Kasper,E90*,2026-12-18 15:00:00,2026-12-30,2026-12-29 15:00:00,In Production,PRINTING,0.0,SOUTHEAST,,CAD_CAM,0,2,3,0,False,False,False,False
-467639,,Austin Czarnecki,E21*,2026-12-18 15:09:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,NORTH,,Scheduling,0,2,3,0,False,False,False,False
-467641,,Benjamin Baptist,E81*,2026-12-18 15:16:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,3,0,False,False,False,False
-467642,,Haytham Safi,E59*,2026-12-18 15:47:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,3,0,False,False,False,False
+467639,,Austin Czarnecki,E21*,2026-12-18 15:09:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,NORTH,,Scheduling,1,2,3,0,False,False,False,False
+467641,,Benjamin Baptist,E81*,2026-12-18 15:16:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,1,2,3,0,False,False,False,False
+467642,,Haytham Safi,E59*,2026-12-18 15:47:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,1,2,3,0,False,False,False,False
 467644,,Abigail Cortis,E238*,2026-12-18 15:56:00,2026-12-30,2026-12-29 15:00:00,In Production,PORCIP LISA,0.0,NORTH,,Implants,0,5,3,0,False,False,False,False
-467645,,Andrew Jursik,E46*,2026-12-18 15:59:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,3,0,False,False,False,False
+467645,,Andrew Jursik,E46*,2026-12-18 15:59:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,1,2,3,0,False,False,False,False
 467652,,Nina Arora,E341*,2026-12-18 17:07:00,2026-12-30,2026-12-29 15:00:00,In Production,PRINTING,0.0,SOUTHEAST,,CAD_CAM,0,2,3,0,False,False,False,False
 467656,,Jad Atassi,V268,2026-12-21 08:40:00,2026-12-30,2026-12-29 15:00:00,In Production,SENTFORDESIGN,0.0,GL,,CAD_CAM,0,2,0,0,False,False,False,False
 467666,,David Dardick,V262,2026-12-21 09:10:00,2026-12-30,2026-12-29 15:00:00,In Production,GRINDING,0.0,NORTH,,Fixed,0,3,0,0,False,False,False,False
 467678,,Jason Douts,V4,2026-12-21 11:35:00,2026-12-30,2026-12-29 15:00:00,In Production,SCANNING,0.0,INDIANA,,Surgical,0,7,0,0,False,False,False,False
-467688,,Anthony Lombardi,EV-122126091723,2026-12-21 12:54:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,0,2,0,0,False,False,False,False
+467688,,Anthony Lombardi,EV-122126091723,2026-12-21 12:54:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,CENTRAL,,Scheduling,1,2,0,0,False,False,False,False
 467702,,Mark Anderson,EV-122126102928,2026-12-21 13:31:00,2026-12-30,2026-12-29 15:00:00,In Production,MATCHING TABLE,0.0,SOUTHEAST,,Fixed,0,3,0,0,False,False,False,False
 467722,,Mikhail Korolyov,N77*,2026-12-21 14:45:00,2026-12-30,2026-12-29 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,0,0,False,False,False,False
 467778,,Mikhail Korolyov,H906,2026-12-22 11:10:00,2026-12-30,2026-12-29 15:00:00,In Production,RUSHMILLINGSHELF,0.0,GL,,CAD_CAM,0,2,-1,0,False,False,False,False
@@ -327,7 +327,7 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467179,,Devang Thakkar,V204,2026-12-14 13:54:00,2027-01-04,2026-12-30 15:00:00,In Production,REMIPMARY,0.0,SOUTHEAST,,Removable,0,5,7,0,False,False,False,False
 467212,,Tariq Riyal,F194*,2026-12-14 15:05:00,2027-01-04,2026-12-30 15:00:00,In Production,CADSTALLED,0.0,GL,,CAD_CAM,4,2,7,0,False,True,False,True
 467231,,Mudra Patel,E301!,2026-12-17 07:47:00,2027-01-04,2026-12-30 15:00:00,In Production,REMIPMARY,0.0,WEST,,Removable,1,5,4,0,False,False,False,False
-467277,,Paul Lukawski,H208,2026-12-15 14:07:00,2027-01-04,2026-12-30 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,0,2,6,0,False,False,False,False
+467277,,Paul Lukawski,H208,2026-12-15 14:07:00,2027-01-04,2026-12-30 15:00:00,In Production,CADSTALLED,0.0,WEST,,CAD_CAM,1,2,6,0,False,False,False,False
 467333,,Mark Anderson,H935,2026-12-15 17:10:00,2027-01-04,2026-12-30 15:00:00,In Production,IOS,0.0,SOUTHEAST,,Surgical,1,7,6,0,False,False,False,False
 467432,,Linora Nissan,P842,2026-12-17 09:06:00,2027-01-04,2026-12-30 15:00:00,In Production,GRINDING,0.0,GL,,Fixed,0,3,4,0,False,False,False,False
 467455,,Victor Grandinetti,P941*,2026-12-17 11:30:00,2027-01-04,2026-12-30 15:00:00,In Production,SPLPREP,0.0,GL,,Unknown,0,5,4,0,False,False,False,False
@@ -347,13 +347,13 @@ Cases_CaseNumber,Cases_CustomerID,Cases_DoctorName,Cases_PanNumber,Cases_DateIn,
 467612,,Gary Tapak,E226,2026-12-18 13:44:00,2027-01-04,2026-12-30 15:00:00,In Production,SENTFORDESIGN,0.0,SOUTHEAST,,CAD_CAM,0,2,3,0,False,False,False,False
 467650,,Nick Feller,E300*,2026-12-18 16:33:00,2027-01-04,2026-12-30 14:00:00,In Production,PRINTING,0.0,UPS: 03,,CAD_CAM,0,2,3,0,False,False,False,False
 467681,,Jason Douts,V223,2026-12-21 11:41:00,2027-01-04,2026-12-30 15:00:00,In Production,SCANNING,0.0,INDIANA,,Surgical,0,7,0,0,False,False,False,False
-467689,,Michael Frantal,EV-122126093456,2026-12-21 12:59:00,2027-01-04,2026-12-30 14:00:00,In Production,EVD SUBMITTED,0.0,UPS: 03,,Scheduling,0,2,0,0,False,False,False,False
-467690,,Patrick Yerkes,EV-122126095907,2026-12-21 13:04:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,0,2,0,0,False,False,False,False
+467689,,Michael Frantal,EV-122126093456,2026-12-21 12:59:00,2027-01-04,2026-12-30 14:00:00,In Production,EVD SUBMITTED,0.0,UPS: 03,,Scheduling,1,2,0,0,False,False,False,False
+467690,,Patrick Yerkes,EV-122126095907,2026-12-21 13:04:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,WEST,,Scheduling,1,2,0,0,False,False,False,False
 467696,,Mikhail Korolyov,V901*,2026-12-21 13:21:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,0,0,False,False,False,False
-467698,,Simon Tadros,V914*,2026-12-21 13:27:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,SOUTHEAST,,Scheduling,0,2,0,0,False,False,False,False
+467698,,Simon Tadros,V914*,2026-12-21 13:27:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,SOUTHEAST,,Scheduling,1,2,0,0,False,False,False,False
 467700,,Manas Chug,V280,2026-12-21 13:29:00,2027-01-04,2026-12-30 15:00:00,In Production,SCANNING,0.0,WEST,,Surgical,0,7,0,0,False,False,False,False
-467703,,Brian Douts,V908*,2026-12-21 13:39:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,INDIANA,,Scheduling,0,2,0,0,False,False,False,False
-467704,,Joseph Balice,V49*,2026-12-21 13:43:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,0,0,False,False,False,False
+467703,,Brian Douts,V908*,2026-12-21 13:39:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,INDIANA,,Scheduling,1,2,0,0,False,False,False,False
+467704,,Joseph Balice,V49*,2026-12-21 13:43:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,1,2,0,0,False,False,False,False
 467705,,Simon Tadros,V62*,2026-12-21 13:46:00,2027-01-04,2026-12-30 15:00:00,In Production,SPLPREP,0.0,GL,,Unknown,0,5,0,0,False,False,False,False
 467707,,Andrew Jursik,V923*,2026-12-21 13:49:00,2027-01-04,2026-12-30 15:00:00,In Production,EVD SUBMITTED,0.0,GL,,Scheduling,0,2,0,0,False,False,False,False
 467709,,Brian Douts,V949*,2026-12-21 14:03:00,2027-01-04,2026-12-30 15:00:00,In Production,MATCHING TABLE,0.0,INDIANA,,Fixed,0,3,0,0,False,False,False,False
