@@ -8,13 +8,11 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 465019,WITMAT,Matthew Witt,2026-11-16,2026-11-24,In Production,905.29,43,True
 466020,LEURIN,Ringo Leung,2026-12-01,2026-12-16,In Production,848.4,28,True
 466110,WALBRIOP,,2026-12-01,2026-12-31,In Production,181.78,28,False
-466990,TADSIM,Simon Tadros,2026-12-10,2026-12-30,In Production,344.09,19,False
 467073,BERDANCP,,2026-12-11,2027-01-04,In Production,597.83,18,False
 467192,SHRRAJ,,2026-12-14,2026-12-31,In Production,403.87,15,False
 467194,FIEJAM,,2026-12-14,2027-01-14,In Production,622.7,15,False
 467196,RAIMANNA,Mandeep Raina,2026-12-14,2026-12-30,In Production,577.25,15,False
 467212,RIYTARCHI,,2026-12-14,2027-01-04,In Production,1494.7,15,False
-467225,ANKSHA,Shaan Ankola,2026-12-14,2026-12-30,In Production,444.95,15,False
 467226,HASFAY,Fayda Hassan,2026-12-14,2026-12-30,In Production,139.38,15,False
 467372,SYLCOLBL,,2026-12-16,2027-01-05,In Production,482.2,13,False
 467407,LEZBEA,,2026-12-16,2026-12-31,In Production,128.18,13,False
@@ -31,7 +29,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467692,PETCHR,,2026-12-21,2027-01-06,In Production,0.0,8,False
 467697,RHICAT,,2026-12-21,2027-01-05,In Production,83.83,8,False
 467799,BOYMIC,,2026-12-22,2027-01-04,In Production,157.56,7,False
-467824,KORMIK,Mikhail Korolyov,2026-12-22,2026-12-30,In Production,78.78,7,False
 467830,DOUBRI,,2026-12-22,2027-01-04,In Production,79.79,7,False
 467853,STRPET,,2026-12-22,2027-01-05,In Production,90.89,7,False
 467856,BALJOS,,2026-12-22,2027-01-12,In Production,257.78,7,False
@@ -67,7 +64,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467711,LEEEST,,2026-12-21,2027-01-04,In Production,0.0,8,False
 467725,BOYMIC,,2026-12-21,2027-01-04,In Production,0.0,8,False
 467727,JURAND,,2026-12-21,2027-01-04,In Production,99.99,8,False
-467730,SIETOM,Tom Siewert,2026-12-21,2026-12-30,In Production,69.69,8,False
 467731,BALJOS,,2026-12-21,2027-01-04,In Production,69.69,8,False
 467732,CZAAUS,,2026-12-21,2027-01-04,In Production,90.89,8,False
 467733,ALSEMA,,2026-12-21,2027-01-04,In Production,90.89,8,False
@@ -96,7 +92,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467865,SHAAMI,,2026-12-22,2027-01-05,In Production,69.69,7,False
 467866,SEHSTE,Stephen Seheult,2026-12-22,2026-12-30,In Production,95.95,7,False
 467870,ANDMAR,,2026-12-22,2027-01-05,In Production,363.58,7,False
-467872,LOMANTM,Anthony Lombardi,2026-12-22,2026-12-30,In Production,69.69,7,False
 467876,SEERANNV,,2026-12-23,2027-01-07,In Production,90.89,6,False
 467895,CANMICME,,2026-12-23,2027-01-07,In Production,181.78,6,False
 467896,KORMIK,,2026-12-23,2027-01-06,In Production,78.78,6,False
@@ -111,7 +106,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467918,BOYMIC,,2026-12-23,2027-01-05,In Production,78.78,6,False
 467919,SINPAU,,2026-12-23,2027-01-05,In Production,157.56,6,False
 467950,SHAATI,,2026-12-23,2027-01-07,In Production,359.56,6,False
-467951,MACHAZ,Hazel Santiago-Macanip,2026-12-23,2026-12-30,In Production,210.69,6,False
 467953,LOMANTJO,,2026-12-23,2027-01-05,In Production,69.69,6,False
 467955,BRERIC,,2026-12-23,2027-01-06,In Production,106.83,6,False
 467959,CANMICME,,2026-12-23,2027-01-05,In Production,90.89,6,False
@@ -149,21 +143,13 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 468080,MACHAZ,,2026-12-29,2027-01-07,In Production,89.89,0,False
 467420,RIYTARCHI,Tariq Riyal,2026-12-16,2026-12-30,In Production,444.95,13,False
 467498,SAMJACSTC,,2026-12-17,2027-01-04,In Production,78.78,12,False
-467571,JURAND,Andrew Jursik,2026-12-18,2026-12-30,In Production,0.0,11,False
-467588,HANMIR,Mirette Hanna,2026-12-18,2026-12-30,In Production,83.83,11,False
-467609,REMTHO,Thomas Remijas,2026-12-18,2026-12-30,In Production,128.18,11,False
 467612,TAPGAR,,2026-12-18,2027-01-04,In Production,128.18,11,False
-467623,CHUMAN,Manas Chug,2026-12-18,2026-12-30,In Production,83.83,11,False
-467656,ATAJAD,Jad Atassi,2026-12-21,2026-12-30,In Production,78.78,8,False
 467680,SYLCOLBL,,2026-12-21,2027-01-05,In Production,128.08,8,False
 467700,CHUMAN,,2026-12-21,2027-01-04,In Production,83.83,8,False
 467752,SUHINE,Ine Suh,2026-12-22,2026-12-30,In Production,86.78,7,False
 467898,DOUBRI,,2026-12-23,2027-01-05,In Production,79.79,6,False
-467984,PICGIN,Gina Piccioni,2026-12-28,2026-12-30,In Production,0.0,1,False
 467164,GAFCOL,,2026-12-14,2027-01-04,In Production,517.02,15,False
 467299,ALIFAT,Fatjona Aliaj,2026-12-15,2026-12-30,In Production,517.02,14,False
-467370,SYLCOLBL,Colton Sylvester,2026-12-16,2026-12-30,In Production,128.08,13,False
-467404,ZIVKRI,Kristina Zivrev,2026-12-16,2026-12-30,In Production,533.2,13,False
 467777,MARALI,,2026-12-22,2027-01-07,In Production,168.48,7,False
 467886,FIEJAM,,2026-12-23,2027-01-06,In Production,6.99,6,False
 467970,ATAJAD,,2026-12-28,2027-01-04,In Production,78.78,1,False
@@ -180,7 +166,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467624,ARBFRA,,2026-12-18,2027-01-07,In Production,481.67,11,False
 467625,ARBFRA,,2026-12-18,2027-01-07,In Production,481.67,11,False
 467650,FELNIC,,2026-12-18,2027-01-04,In Production,115.83,11,False
-467658,ATAJAD,,2026-12-21,2027-01-05,In Production,236.34,8,False
 467736,SULKHAFL,,2026-12-21,2027-01-08,In Production,627.31,8,False
 467737,RYASEA,,2026-12-21,2027-01-04,In Production,121.19,8,False
 467738,KORMIK,,2026-12-21,2027-01-06,In Production,332.83,8,False
@@ -197,7 +182,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 463927,FIODAV,David Fiore,2026-11-03,2026-12-30,In Production,4663.09,56,False
 466479,GANPOO,Poornima Gangaji,2026-12-04,2026-12-18,In Production,269.99,25,True
 466836,SOHMUHLA,,2026-12-09,2027-01-06,In Production,750.43,20,False
-467619,THADEVHOM,,2026-12-18,2027-01-15,In Production,222.92,11,False
 466787,ANKSHA,Shaan Ankola,2026-12-09,2026-12-15,In Production,0.0,20,True
 467286,GAFMEG,,2026-12-15,2027-01-06,In Production,118.08,14,False
 467594,ARRLIN,Linda Gioia Arrich,2026-12-18,2026-12-30,In Production,0.0,11,False
@@ -212,7 +196,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467915,LOMANTM,,2026-12-23,2027-01-04,In Production,69.69,6,False
 467978,LOMANTM,,2026-12-28,2027-01-04,In Production,34.85,1,False
 467992,TADSIM,,2026-12-28,2027-01-04,In Production,78.78,1,False
-467750,LEEALI,Alisa YouYeon Lee,2026-12-22,2026-12-30,In Production,118.08,7,False
 467963,LOMANTM,,2026-12-24,2027-01-04,In Production,69.69,5,False
 466913,PATPINNA,,2026-12-10,2027-01-05,In Production,0.0,19,False
 467741,RODJOR,,2026-12-21,2027-01-07,In Production,454.45,8,False
@@ -248,7 +231,6 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467929,GLOANT,,2026-12-23,2027-01-05,In Production,111.09,6,False
 467980,DOUBRI,,2026-12-28,2027-01-06,In Production,558.53,1,False
 466256,GAMBRI,,2026-12-02,2027-01-04,In Production,0.0,27,False
-467140,GAMBRI,Brian Gambla,2026-12-14,2026-12-30,In Production,2018.94,15,False
 467409,SUKMAJ,,2026-12-16,2027-01-06,In Production,1407.84,13,False
 467439,LAMLOR,,2026-12-17,2027-01-06,In Production,517.02,12,False
 467589,MCCSCO,,2026-12-18,2027-01-07,In Production,936.15,11,False
@@ -271,12 +253,10 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 467904,SACELI,,2026-12-23,2027-01-05,In Production,162.17,6,False
 467909,GRAVICDES,,2026-12-23,2027-01-06,In Production,107.63,6,False
 466895,NEWDAV,,2026-12-10,2027-01-05,In Production,163.22,19,False
-467726,AHMSAN,,2026-12-21,2027-01-04,In Production,180.6,8,False
 467729,DARDAVSB2,,2026-12-21,2027-01-04,In Production,107.88,8,False
 467849,GRAVICDES,,2026-12-22,2027-01-07,In Production,340.67,7,False
 467897,GALPET,,2026-12-23,2027-01-06,In Production,310.63,6,False
 467906,KASNIK,,2026-12-23,2027-01-07,In Production,248.26,6,False
-467945,ACIMIC,Michael Acierno,2026-12-23,2026-12-30,In Production,86.63,6,False
 467947,ACIMIC,,2026-12-23,2027-01-06,In Production,86.63,6,False
 467956,BLALOR,,2026-12-23,2027-01-05,In Production,223.01,6,False
 467960,HIJNAN,,2026-12-24,2027-01-06,In Production,182.37,5,False
@@ -290,18 +270,14 @@ case_number,account_id,doctor_name,date_in,due_date,status,total_charge,days_in_
 466507,FRAMIC,,2026-12-22,2027-01-06,In Production,211.07,7,False
 467282,MORCHR,,2026-12-22,2027-01-05,In Production,169.59,7,False
 467578,NIEMAR,,2026-12-18,2027-01-08,In Production,285.38,11,False
-467759,CULSEA,,2026-12-22,2027-01-04,In Production,213.05,7,False
 467761,GREDANPA,,2026-12-22,2027-01-15,In Production,153.44,7,False
-467828,KORMIK,Mikhail Korolyov,2026-12-22,2026-12-30,In Production,248.26,7,False
 467249,GAFMEG,,2026-12-23,2027-01-12,In Production,155.73,6,False
 466998,NISLIN,,2026-12-23,2027-01-04,In Production,148.74,6,False
 465775,NUCMAG,,2026-12-28,2027-01-05,In Production,168.58,1,False
 467114,HYVIRE,,2026-12-11,2027-01-08,In Production,0.0,18,False
 467634,SANBRA,,2026-12-28,2027-01-11,In Production,342.82,1,False
 465480,BRERIC,Richard Brenner,2026-11-23,2026-12-14,In Production,0.0,36,True
-467435,LOSJOH,,2026-12-17,2027-01-06,In Production,345.8,12,False
 467575,IWAAGG,,2026-12-18,2027-01-06,In Production,621.82,11,False
-467593,PATPINNA,,2026-12-18,2027-01-04,In Production,247.6,11,False
 467421,MCCCHR,,2026-12-21,2027-01-08,In Production,285.74,8,False
 467618,GAFCOL,,2026-12-18,2027-01-06,In Production,55.85,11,False
 467643,PAPAMI,,2026-12-18,2027-01-05,In Production,31.88,11,False
